@@ -14,3 +14,4 @@ Example notebooks
 .. nbgallery::
 
    /notebooks/formulary/coulomb
+   /notebooks/formulary/collision_frequencies
